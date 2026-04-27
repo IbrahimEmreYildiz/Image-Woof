@@ -1,0 +1,86 @@
+# ========================
+# Dataset & Large Files
+# ========================
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+imagewoof*/
+data/
+
+# ========================
+# Model Checkpoints
+# ========================
+*.pth
+*.pt
+*.ckpt
+models/
+checkpoints/
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+*.env
+
+# ========================
+# OS Files
+# ========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========================
+# Logs & Temp
+# ========================
+*.log
+logs/
+tmp/
+temp/
